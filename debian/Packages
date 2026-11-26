@@ -1,21 +1,4 @@
 Package: box64-android
-Version: 0.4.5+20261114T130323.a46caf3-1
-Architecture: arm64
-Maintainer: dofficialgman@gmail.com
-Installed-Size: 37376
-Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-rpi4arm64, box64-rpi3arm64, box64-tegrax1, box64-rk3399
-Provides: box64
-Filename: ./box64-android_0.4.5+20261114T130323.a46caf3-1_arm64.deb
-Size: 7110420
-MD5sum: fdcd061d4dca2aee2790922f2125faa7
-SHA1: 88c9ddac77c1324a60163656812f0bf85b806eb4
-SHA256: 56302a4797c36afed88a64048521df911dcde5bb789db9fd7df9842430169ccf
-Section: checkinstall
-Priority: extra
-Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
- Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
-
-Package: box64-android
 Version: 0.4.5+20261115T133048.b78a8ca-1
 Architecture: arm64
 Maintainer: dofficialgman@gmail.com
@@ -66,18 +49,18 @@ Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
  Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
 
-Package: box64-generic-arm
-Version: 0.4.5+20261114T125906.a46caf3-1
+Package: box64-android
+Version: 0.4.5+20261126T162601.7b2b710-1
 Architecture: arm64
 Maintainer: dofficialgman@gmail.com
-Installed-Size: 37376
-Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-android, box64-rpi4arm64, box64-rpi3arm64, box64-tegrax1, box64-rk3399
+Installed-Size: 37384
+Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-rpi4arm64, box64-rpi3arm64, box64-tegrax1, box64-rk3399
 Provides: box64
-Filename: ./box64-generic-arm_0.4.5+20261114T125906.a46caf3-1_arm64.deb
-Size: 7111964
-MD5sum: 50fbec3405c097e7152432a6b0b5e7d5
-SHA1: 191489d6d0f6cccc7d9a515210f915e66ef92ca6
-SHA256: e5e81c5a71cf3baab369740f53fe74129278c2cd81f1e099832767c91b41eb54
+Filename: ./box64-android_0.4.5+20261126T162601.7b2b710-1_arm64.deb
+Size: 7099312
+MD5sum: 9258b01de13ac5982384d248414a1f83
+SHA1: e349008c6dc3d22e1eb419dc0e30c55986f487d2
+SHA256: 796fdf4ad06bdc01a4691b9478601e83d0a812c4e00ef5d8fdb2094338c2d13b
 Section: checkinstall
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
@@ -134,18 +117,18 @@ Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
  Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
 
-Package: box64-rk3399
-Version: 0.4.5+20261114T132003.a46caf3-1
+Package: box64-generic-arm
+Version: 0.4.5+20261126T162157.7b2b710-1
 Architecture: arm64
 Maintainer: dofficialgman@gmail.com
-Installed-Size: 37656
-Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi4arm64, box64-rpi3arm64, box64-tegrax1
+Installed-Size: 37380
+Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-android, box64-rpi4arm64, box64-rpi3arm64, box64-tegrax1, box64-rk3399
 Provides: box64
-Filename: ./box64-rk3399_0.4.5+20261114T132003.a46caf3-1_arm64.deb
-Size: 7066984
-MD5sum: e9c03baac13eab2785b81fe15adf3eea
-SHA1: 210adb16e8a738145564695bbb2b88a4db45a0b6
-SHA256: c31946b5545692d7a4ef1e16354778b5c9c9e39c30312326555871a1c683d49d
+Filename: ./box64-generic-arm_0.4.5+20261126T162157.7b2b710-1_arm64.deb
+Size: 7098944
+MD5sum: 198e8185401ed88b27594ea2dd07f804
+SHA1: cb217cdb7555ec9dfdaca2a92e52d939a7f7e7a4
+SHA256: 392fd2d2d857bb21b241cf5e03b3445f458f02f82892ead31a8402909b7f8286
 Section: checkinstall
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
@@ -202,18 +185,18 @@ Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
  Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
 
-Package: box64-rpi3arm64
-Version: 0.4.5+20261114T131138.a46caf3-1
+Package: box64-rk3399
+Version: 0.4.5+20261126T164215.7b2b710-1
 Architecture: arm64
 Maintainer: dofficialgman@gmail.com
-Installed-Size: 37636
-Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi4arm64, box64-tegrax1, box64-rk3399
+Installed-Size: 37668
+Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi4arm64, box64-rpi3arm64, box64-tegrax1
 Provides: box64
-Filename: ./box64-rpi3arm64_0.4.5+20261114T131138.a46caf3-1_arm64.deb
-Size: 7063048
-MD5sum: d4d85152b9c78b9e0c7e1106236d8ea7
-SHA1: b82ca808aa029604dc19acd86984e3d4b18d7068
-SHA256: 2cdb7597147248a4b664660347dd4dfb2635581d79465871a11ffb8dc0d25c9e
+Filename: ./box64-rk3399_0.4.5+20261126T164215.7b2b710-1_arm64.deb
+Size: 7079976
+MD5sum: 53b8a3e3e25b0a0e30fad717037e3b01
+SHA1: 71ef3e5c077ede4f8d013c88428fb845d66ebd1f
+SHA256: 5b25e6a53433d5487d47ebeabaf6f13a8e618478ec50ad3befd2912c1d474296
 Section: checkinstall
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
@@ -270,18 +253,18 @@ Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
  Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
 
-Package: box64-rpi4arm64
-Version: 0.4.5+20261114T130733.a46caf3-1
+Package: box64-rpi3arm64
+Version: 0.4.5+20261126T163407.7b2b710-1
 Architecture: arm64
 Maintainer: dofficialgman@gmail.com
-Installed-Size: 37636
-Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi3arm64, box64-tegrax1, box64-rk3399
+Installed-Size: 37652
+Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi4arm64, box64-tegrax1, box64-rk3399
 Provides: box64
-Filename: ./box64-rpi4arm64_0.4.5+20261114T130733.a46caf3-1_arm64.deb
-Size: 7068184
-MD5sum: 98a97f712cd55b5426a941c5441ca107
-SHA1: ba7c7af93ff8a35f09b0626044fb65a78ac2345c
-SHA256: 6d793022e1255e657186c37be48eff42bdf216227b702ce20ecee530910e2c5f
+Filename: ./box64-rpi3arm64_0.4.5+20261126T163407.7b2b710-1_arm64.deb
+Size: 7062992
+MD5sum: 6c42325dd0f130b7bce011b846900333
+SHA1: 540fc8e6b2881e6e2edc8b7e9cd0088cf2bb2c01
+SHA256: c250876f1e29c8d90d8a5c95abf057333d439902017c8e64dfbff64fe354b2cb
 Section: checkinstall
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
@@ -338,18 +321,18 @@ Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
  Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
 
-Package: box64-tegrax1
-Version: 0.4.5+20261114T131548.a46caf3-1
+Package: box64-rpi4arm64
+Version: 0.4.5+20261126T163004.7b2b710-1
 Architecture: arm64
 Maintainer: dofficialgman@gmail.com
-Installed-Size: 45016
-Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi4arm64, box64-rpi3arm64, box64-rk3399
+Installed-Size: 37632
+Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi3arm64, box64-tegrax1, box64-rk3399
 Provides: box64
-Filename: ./box64-tegrax1_0.4.5+20261114T131548.a46caf3-1_arm64.deb
-Size: 8752276
-MD5sum: 1b118a525e57aff85e02312737b0364d
-SHA1: 1440087de8fc3041efef1940df950a47c99e82a3
-SHA256: 3fcada8effa80c8b55c1a21beba24a73f0c5256a1d22cad815ea52f1bcb9cec5
+Filename: ./box64-rpi4arm64_0.4.5+20261126T163004.7b2b710-1_arm64.deb
+Size: 7061784
+MD5sum: 00368531c18d9c80ec25b1018279a9b4
+SHA1: 6e1b45297d209842ed387899f67356d6908b0d3e
+SHA256: fd4e14347081e57e7240fbd20bec2acd56874d74d1fdadbafe241ea1525d1514
 Section: checkinstall
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
@@ -401,6 +384,23 @@ Size: 8727384
 MD5sum: 63f83e88f226bfcad193b45c56d03c3c
 SHA1: afa875308e438c989df42893aea78b802ecacb1e
 SHA256: d90aeb477d7956b5d906d56668d19e7f6b0f96cec5a9c97c886dc21cc44e9445
+Section: checkinstall
+Priority: extra
+Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
+ Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
+
+Package: box64-tegrax1
+Version: 0.4.5+20261126T163812.7b2b710-1
+Architecture: arm64
+Maintainer: dofficialgman@gmail.com
+Installed-Size: 44968
+Conflicts: qemu-user-static, box64, box64-generic-arm-page16k, box64-generic-arm, box64-android, box64-rpi4arm64, box64-rpi3arm64, box64-rk3399
+Provides: box64
+Filename: ./box64-tegrax1_0.4.5+20261126T163812.7b2b710-1_arm64.deb
+Size: 8749876
+MD5sum: aa8648b320e92eee7e14aeb1f694483a
+SHA1: a692b87afa0739c829b0c3b6f0754b616565012a
+SHA256: 6aa01a59c9f19515025f920dfddc248f037a36331814c52ee739a003acee185f
 Section: checkinstall
 Priority: extra
 Description: Box64 lets you run x86_64 Linux programs (such as games) on non-x86_64 Linux systems, like ARM (host system needs to be 64bit little-endian)
